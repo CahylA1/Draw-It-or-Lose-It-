@@ -1,6 +1,6 @@
 # Draw-It-or-Lose-It-
 
-This repository contains my completed software design document for The Gaming Room: `CS 230 Project Software Design Template.docx`.
+This repository contains my completed software design document for The Gaming Room: `230P3.docx`.
 
 ## Reflection
 
